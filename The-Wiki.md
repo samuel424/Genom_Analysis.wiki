@@ -14,7 +14,7 @@ The pipeline for the basic analysis is explained with Figure 1 seen below. The b
 ### Figure 2
 ![Kopia av Genom_Analys_Proj_Image_Pipeline drawio](https://user-images.githubusercontent.com/370074/160461395-597b7962-44e2-4d61-9f4d-acba5cb864d1.png)
 
-### Time frame
+## Time frame
 
 The deadline for the project is 18 of May. My personal goal would to be done with the basic pipeline by the end of this week-
 All the softwares should be preformed and completed by the beginning of May at the latest. 
