@@ -33,15 +33,10 @@ Table 1 shows the checkpoint throughput the project.
 In order to achieve better organised data, metadata will be sorted in a separate folder. Each file created in UPPMAX will start with an  descriptive title + time and date. And each file name will follow the following bulle point:
 
 * Write one sample per row and one variable per column. For example, all information about the SRR00001 should be on the same row where columns are variables such as: SRA_identifier, tissue, stage, type_of_sequencing, etc.
-
 * Do not merge cells!
-
 * Avoid spaces! Use ‘-’ or ‘_’ instead.
-
 * Be consistent
-
 * Use informative names
-
 * Save the data in plain text files as .tsv (tab-separated values) or .csv (comma-separated values)
 
 ## Overview of tools Bioinformation Technology
