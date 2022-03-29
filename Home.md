@@ -44,7 +44,7 @@ In order to achieve better organised data, metadata will be sorted in a separate
 
 * Save the data in plain text files as .tsv (tab-separated values) or .csv (comma-separated values)
 
-### Biological resources
+### Overview of tools Bioinformation Technology
 SMS: Manipulating sequences
 https://www.bioinformatics.org/sms2/index.html
 
