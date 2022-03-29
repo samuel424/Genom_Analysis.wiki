@@ -41,5 +41,6 @@ In order to achieve better organised data, metadata will be sorted in a separate
 * Save the data in plain text files as .tsv (tab-separated values) or .csv (comma-separated values)
 
 ### Biological resources
+![image](https://user-images.githubusercontent.com/370074/160572740-7d67076e-d698-44b6-8408-db7c168c2f51.png)
 
 
