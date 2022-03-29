@@ -2,9 +2,7 @@ Welcome to the wiki for the project in Genome Analysis at Uppsala university by 
 In this wiki the project plan for the workflow of the project will be presented. For more information about the code used in this project head to the readme.md file.
 
 # Project Plan
-The purpose of the project plan is to guide planning and keep the data organized. The aim of the project is to by re-analyze the data from "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" in a similar way as the authors did and re-evaluate their biological conclusions. Questions that is indented to be answered is weather the nucleotide biosynthesis and carbohydrate metabolism are critical metabolic pathways for the proliferation and survival of E. faecium in the bloodstream. 
-
-Most, if not all  the analysis will be preformed on the high-performance computer UPPMAX. Thus no need for local storage is required. 
+The purpose of the project plan is to guide planning and keep the data organized. The aim of the project is to re-analyze the data from "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" in a similar way as the authors did and re-evaluate their biological conclusions. Questions that is indented to be answered is whether the nucleotide biosynthesis and carbohydrate metabolism are critical metabolic pathways for the proliferation and survival of E. faecium in the (human) bloodstream. Most, if not all , of the analysis will be preformed on the high-performance computer UPPMAX. Thus no need for local storage is required. 
 
 
 ## Genomic Analysis and pipeline
