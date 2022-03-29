@@ -16,8 +16,7 @@ The pipeline for the basic analysis is explained with Figure 1 seen below. The b
 
 ## Time frame
 
-The deadline for the project is 18 of May. My personal goal would to be done with the basic pipeline by the end of this week-
-All the softwares should be preformed and completed by the beginning of May at the latest. 
+The deadline for the project is 18 of May. My personal goal would to be done with the basic pipeline 
 
 In order to better organize data, metadata will be sorted in separate folder- each file will start with descriptive title with a date. And each file name will follow the following bulle point:
 
