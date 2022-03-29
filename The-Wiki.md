@@ -14,7 +14,8 @@ The pipeline for the basic analysis is explained with Figure 1 seen below. The b
 
 
 ### Figure 2
-![Kopia av Genom_Analys_Proj_Image_Pipeline drawio (2)](https://user-images.githubusercontent.com/370074/160571610-da750c87-7f49-4736-8c31-ba62ec8d5afe.png)
+![Kopia av Genom_Analys_Proj_Image_Pipeline drawio (3)](https://user-images.githubusercontent.com/370074/160583053-11a9dc51-07fa-424c-9e3b-d7a2f183b8d6.png)
+
 
 
 ## Time frame
