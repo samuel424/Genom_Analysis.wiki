@@ -9,7 +9,7 @@ The purpose of the project plan is to guide planning and keep the data organized
 The pipeline for the basic analysis is explained with Figure 1 seen below. The basic analysis entails the workflow for analysis with the data from Pac-bio. The steps that take longer time to preform is Canu, ~5h for the assembly and the HT-seq ~6h for the differential expression analysis between rich medium and heat-inactivated serum condition. After successful analysis there will be a second genomic analysis from the data provided from the illumina sequencing see Figure 2.
 
 ### Figure 
-![Genom_Analys_Proj_Image_Pipeline](https://user-images.githubusercontent.com/370074/160571377-9cb1f649-b73a-49b0-aa76-93e613d2c1f8.jpg)
+![Genom_Analys_Proj_Image_Pipeline](https://user-images.githubusercontent.com/370074/160571477-3c5116ac-a9e3-4585-9821-d3e6ddd3cd87.jpg)
 
 
 ### Figure 2
