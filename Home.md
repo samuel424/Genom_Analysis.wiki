@@ -5,7 +5,7 @@ In this wiki the project plan for the workflow of the project will be presented.
 The purpose of the project plan is to guide planning and keep the data organized. The aim of the project is to re-analyze the data from "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" in a similar way as the authors did and re-evaluate their biological conclusions. Questions that is indented to be answered is whether the nucleotide biosynthesis and carbohydrate metabolism are critical metabolic pathways for the proliferation and survival of E. faecium in the (human) bloodstream. Most, if not all , of the analysis will be preformed on the high-performance computer UPPMAX. Thus no need for local storage is required. 
 
 
-## Genomic Analysis and pipeline
+## Genomic Analysis And Pipeline
 The pipeline for the basic analysis is explained with Figure 1 seen below. The basic analysis entails the workflow for analysis with the data from Pac-bio. The steps that take longer time to preform is Canu, ~5h for the assembly and the HT-seq ~6h for the differential expression analysis between rich medium and heat-inactivated serum condition. After successful analysis there will be a second genomic analysis from the data provided from the illumina sequencing see Figure 2.
 
 ### Figure 1
