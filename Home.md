@@ -10,11 +10,13 @@ The pipeline for the basic analysis is explained with Figure 1 seen below. The b
 
 ### Figure 1
 ![Genom_Analys_Proj_Image_Pipeline drawio (2)](https://user-images.githubusercontent.com/370074/160572359-c4577893-5e80-4cc4-bf7b-910011e64b6c.png)
+
 Figure 1 shows the pipline for Pac-Bio, this is the basic pipline for grade 3. There is a blanc for "Reads preprocessing", the reason for this is that there is no Reads preprocessing for this data. 
 
 
 ### Figure 2
 ![Kopia av Genom_Analys_Proj_Image_Pipeline drawio (3)](https://user-images.githubusercontent.com/370074/160583053-11a9dc51-07fa-424c-9e3b-d7a2f183b8d6.png)
+
 Figure 2 shows the pipline for Illumina
 
 ## Time frame
@@ -23,6 +25,7 @@ The deadline for the project is 18 of May. My personal goal would to have a func
 
 ### Table 1
 ![Screenshot 2022-03-29 at 10 40 18](https://user-images.githubusercontent.com/370074/160570592-4ce2b246-2849-4938-a552-465da4ba2a71.png)
+
 Table 1 shows the checkpoint throughput the project.
 
 ## Checkpoints
