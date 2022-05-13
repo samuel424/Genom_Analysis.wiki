@@ -3,9 +3,9 @@
 ## Canu to perform Genome assembly with Pac-BIO
 
 The analysis was started with performing a assembly on the DNA retrieved from project map: 
-´´´
+```
 /proj/uppmax2022-2-5/Genome_Analysis/1_Zhang_2017/genomics_data/
-´´´
+```
 This data was at first copied to my local directory with a soft link, but lated removed further down in the project because of storage issues. The soft link directory was also the input for the code below. 
 
 ```
