@@ -132,7 +132,7 @@ prokka \
 
 ```
  
-## BAM
+## BWA
  ```
  
 #!/bin/bash
