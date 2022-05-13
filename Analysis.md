@@ -25,18 +25,6 @@ canu \
 
 Output for mummer is <prefix>.contigs.fasta (The genome)
   
-## FASTA QC
-```
-module load bioinfo-tools samtools/0.1.19 bwa
-module load FastQC
-
-# Quality Before
-fastqc /proj/uppmax2022-2-5/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/* -o /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/FASTAQC/Quality_before
-
-# Quality After
-fastqc /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/Trimmomatic/* -o /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/FASTAQC/Quality_after
-
-```
 ## Trimmomatic
 ```
 #!/bin/bash
@@ -60,6 +48,20 @@ trimmomatic PE -phred33 /proj/uppmax2022-2-5/Genome_Analysis/1_Zhang_2017/genomi
 fq.gz_s2 ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 ```
+
+## FASTA QC
+```
+module load bioinfo-tools samtools/0.1.19 bwa
+module load FastQC
+
+# Quality Before
+fastqc /proj/uppmax2022-2-5/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/* -o /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/FASTAQC/Quality_before
+
+# Quality After
+fastqc /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/Trimmomatic/* -o /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/FASTAQC/Quality_after
+
+```
+
 ## BLAST
 
 ### Command for blasting sequence with latest (2.9.0+) nucleotide database.
