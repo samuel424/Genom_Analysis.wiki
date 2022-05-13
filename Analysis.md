@@ -1,5 +1,13 @@
+## All sbatch jobs can also be found in the map called Scripts
 
-## Assemmbly Pac-BIO
+## Canu to perform Genome assembly with Pac-BIO
+
+The analysis was started with performing a assembly on the DNA retrieved from project map: 
+´´´
+/proj/uppmax2022-2-5/Genome_Analysis/1_Zhang_2017/genomics_data/
+´´´
+This data was at first copied to my local directory with a soft link, but lated removed further down in the project because of storage issues. The soft link directory was also the input for the code below. 
+
 ```
 #!/bin/bash
 #SBATCH -A uppmax2022-2-5
@@ -23,9 +31,14 @@ canu \
  -pacbio /home/samuel50/Genom_Analysis/Genomic_Data/PACBIO_data/data/*
 ```
 
-Output for mummer is <prefix>.contigs.fasta (The genome)
+The output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this FASTA file, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there.  
+
+![Screenshot 2022-05-13 at 14 53 48](https://user-images.githubusercontent.com/370074/168287431-93621ec3-1df1-4fe0-97f8-12bd42f4cc31.png)
+
   
 ## Trimmomatic
+Now that DNA is assembled the RNA reads needs to be preprocessed, this is done with Trimmomatic
+
 ```
 #!/bin/bash
 #SBATCH -A uppmax2022-2-5
