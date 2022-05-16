@@ -109,12 +109,19 @@ prokka \
 ## Results
 
 organism: Genus enterococcus_faecium E745
+
 contigs: 12
+
 bases: 3112718
+
 CDS: 3107
+
 gene: 3195
+
 rRNA: 18
+
 tRNA: 69
+
 tmRNA: 1
 
 
