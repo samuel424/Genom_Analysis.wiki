@@ -61,7 +61,7 @@ fastqc /home/samuel50/Genom_Analysis/Genomic_Data/Illumina/Trimmomatic/* -o /hom
 
 ```
 
-# Results and discussion
+## Results and discussion
 The result for the quality before was one html file that shows the quality of the RNA before trimming. it shows overall a good quality. The results after trimming is four different html files, each for the different input files. In the example below we show the quality for the 1 trimmed paired forward read- it looks a bit better. However some out outs, such as 1 trimmed paired reverse read showed a decrease in the quality
 
 Before trimming:
