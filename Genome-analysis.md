@@ -119,12 +119,12 @@ tmRNA: 1
 
 
 ## Discussion
-
+In order to decide if the annotation was acceptable it was compared to the annotation results from the paper. 
 
 # Synteny comparison
 A synteny comparison was made where the assembled genome was compared to a closely related genome of the strain strain E745.
 
-# Method 
+## Method 
 
 The synteny comparison was done in Uppmax with Blastn. Below is the command for blasting sequence with latest (2.9.0+) nucleotide database.
 
@@ -144,7 +144,7 @@ module load blast/2.9.0+
 #Command
 blastn -db nt -query Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -out out_BLAST.txt
  ```
-# Result and Discussion
+## Result and Discussion
 From the output we can see that "Enterococcus faecium strain E745, complete genome" has the best alignment to our sequence from the PAC-BIO output. Thus this is Enterococcus faecium strain E745, GenBank: CP014529.1 is your reference moving forward with analysis.
  
  
