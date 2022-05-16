@@ -165,8 +165,8 @@ htseq-count -f bam -r pos -i ID -s no -t CDS Serum-ERR1797969-file.bam Serum-ERR
  
 The fil created for Bh and Serum needed to then be cut. Because HTseq provided us with a file for each condition, with each file containing the gene and the count for all the three bam files (each in a separate field). The code below is a example of cutting filed 1 and 4 together into a separate file. This was done three times for each conditions, totalt of six files for DEeseq.  
 
- cut -d$'\t' -f 1,4 counts-Serum.txt >counts-Serum-3.txt
- 
+ ``` 
+ cut -d$'\t' -f 1,4 counts-Serum.txt >counts-Serum-3.txt 
  ```
  
 DEseq2 was then run via Uppmax using Rstudio with this R script below. The files to read were specified in a vector, and the conditions were stored in another vector. The conditions, in this case, were either BH or Serum cultures. The Deseq data was then generated using the command DESeqDataSetFromHTSeqCount. The data was then used to generate a MA-plot. The MA plot shows the mean of normalized counts on the x-axis and the logFC value on the y-axis. Each point is a gene that is color-coded to show the statistically significant values in blue, and the non-significant values in grey.
