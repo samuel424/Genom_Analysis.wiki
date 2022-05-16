@@ -176,6 +176,8 @@ DEseq2 was then run via Uppmax using Rstudio with this R script below. The files
 
 A report was also generated which showed the specific genes and their logFC (log fold change) value. The positive logFC values are the genes that have a higher expression in the continuous cultures and the negative values are the genes that have a higher expression in the batch cultures.
 
+With the help of Excel the genes with highest and lowest logFC were chosen
+
 ```
 library("DESeq2")
 directory <- "/home/samuel50/Genom_Analysis/htseq"
@@ -211,6 +213,9 @@ finish(report)
 The resulting MA-plot, as well as the table of the genes and their logFC values, is shown below.
 
 ![Untitled](https://user-images.githubusercontent.com/370074/167854184-90cb323f-bbe9-44b7-91e3-0f70a69a37af.png)
+
+![image](https://user-images.githubusercontent.com/370074/168583305-4c03abf0-c453-40e9-b09a-25d85238da76.png)
+
 
 ## Discussion
 
