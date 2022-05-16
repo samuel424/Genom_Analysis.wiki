@@ -1,10 +1,10 @@
 All sbatch jobs can also be found in the map called Scripts
 
-## Genome assembly & quality control
+# Genome assembly & quality control
 
 Canu was used to perform Genome assembly with the Pac-BIO data. According to the documentation that is provided by Canu, Canu is a whole-genome shotgun de novo assembler that specializes in long-read technologies such as Pac-bio or Oxford Nanopore sequencing. Canu also includes pre-processing as it performs 3 different steps: correction, trimming, and assembly. The correction phase improves the accuracy of the bases in the reads, the trimming phase trims the reads and removes adapters, and then the assembly is made.
 
-### Method
+## Method
 
 The analysis was started with performing a assembly on the DNA retrieved from project map: 
 ```
@@ -35,18 +35,18 @@ canu \
  -pacbio /home/samuel50/Genom_Analysis/Genomic_Data/PACBIO_data/data/*
 ```
 
-### Results
+## Results
 ![Screenshot 2022-05-13 at 14 53 48](https://user-images.githubusercontent.com/370074/168287431-93621ec3-1df1-4fe0-97f8-12bd42f4cc31.png)
 
-### Discustion
+## Discustion
 
 The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The assembly has about the same length as the papers had, a length of 2,569,357 bp.
 
-## Assembly evaluation
+# Assembly evaluation
 
 Two different softwares were used for the assembly evaluation: Mummerplot and Artemis Comparison Tool (ACT). Mummerplot is a plotting tool for the MUMmer package. This is an aligner which, according to its manual, uses a suffix tree algorithm. For mummer a reference is needed. It identifies the Maximum Unique Matches between the two input sequences. ACT is a Java application, and is used for displaying pairwise comparisons between two or more DNA sequences. It is used to identify and analyse regions of similarity.
 
-### Method
+## Method
 
 Before running mummerplot the user needs to align a reference with the contigs from the Genome assembly (canu) with mummer.
 
@@ -67,24 +67,24 @@ Then view or print the postscript plot ref_qry.ps in whatever manner you wish.
   -Use “interactive” instead of “salloc” to allocate cores
   -Don’t use the Windows command line, try instead an interface like MobaXTerm or PuTTy
 
-### Result 
+## Result 
 
-#### Mummer
+### Mummer:
 
  ![ref_qry](https://user-images.githubusercontent.com/370074/163407531-283b7eec-4d74-467f-884a-f4eeba89a62d.png)
  
-#### ACT
+### ACT:
 
 ![act](https://user-images.githubusercontent.com/370074/167854697-50ec159c-91fa-4611-9cc9-b9fd604b9423.png)
 
-#### Discussion
+### Discussion
 
 The Mummer plot showed that the assembly and the reference are both similar. However the starting position is not chosen correctly in the file, thus it appears choppy in the image below. But if the starting position were to be corrected for, there would most probably be is a straight line going right through the plot. The same goes for ACT, is shows similaritiesbetween the files, but the staring position is off. 
  
-## Annotation
+# Annotation
 The annotation was done with Prokka, this is an annotation tool for prokaryotic genomes.
  
-### Method
+## Method
 
 The script below was used to run Prokka. The output included a gff file that was viewed in IGV (interactive genomics viewer). This is the more important output for our analysis. 
  ```
@@ -106,7 +106,7 @@ prokka \
 
 ```
  
-### Results
+## Results
 
 organism: Genus enterococcus_faecium E745
 contigs: 12
@@ -118,13 +118,16 @@ tRNA: 69
 tmRNA: 1
 
 
+## Discussion
 
 
- 
- 
-## BLAST
+# Synteny comparison
+A synteny comparison was made where the assembled genome was compared to a closely related genome of the strain strain E745.
 
-### Command for blasting sequence with latest (2.9.0+) nucleotide database.
+# Method 
+
+The synteny comparison was done in Uppmax with Blastn. Below is the command for blasting sequence with latest (2.9.0+) nucleotide database.
+
  ```
  #!/bin/bash
 #SBATCH -A uppmax2022-2-5
@@ -141,7 +144,7 @@ module load blast/2.9.0+
 #Command
 blastn -db nt -query Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -out out_BLAST.txt
  ```
-
+# Result and Discussion
 From the output we can see that "Enterococcus faecium strain E745, complete genome" has the best alignment to our sequence from the PAC-BIO output. Thus this is Enterococcus faecium strain E745, GenBank: CP014529.1 is your reference moving forward with analysis.
  
  
