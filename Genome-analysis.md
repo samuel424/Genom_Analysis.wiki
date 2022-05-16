@@ -42,6 +42,85 @@ canu \
 
 The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The assembly has about the same length as the papers had, a length of 2,569,357 bp.
 
+## Assembly evaluation
+
+Two different softwares were used for the assembly evaluation: Mummerplot and Artemis Comparison Tool (ACT). Mummerplot is a plotting tool for the MUMmer package. This is an aligner which, according to its manual, uses a suffix tree algorithm. For mummer a reference is needed. It identifies the Maximum Unique Matches between the two input sequences. ACT is a Java application, and is used for displaying pairwise comparisons between two or more DNA sequences. It is used to identify and analyse regions of similarity.
+
+### Method
+
+Before running mummerplot the user needs to align a reference with the contigs from the Genome assembly (canu) with mummer.
+
+```
+module load bioinfo-tools samtools/0.1.19 bwa
+module load MUMmer
+mummer -mum -b -c /domus/h1/samuel50/Genom_Analysis/Genomic_Data/Reference/sequence.fasta /domus/h1/samuel50/Genom_Analysis/Genomic_Data/PACBIO/Complete_Assembly/Complete_Assembly_PACKBIO_30-03-16.38/Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -save mum.txt > ref_qry.mums
+ 
+ mummerplot --postscript --prefix=ref_qry ref_qry.mums
+
+gnuplot ref_qry.gp
+
+```
+Then view or print the postscript plot ref_qry.ps in whatever manner you wish.
+
+ If you want to run Artemis/ACT from Uppmax, you need to keep this into mind:
+  -Use ssh -AX to log into Uppmax
+  -Use “interactive” instead of “salloc” to allocate cores
+  -Don’t use the Windows command line, try instead an interface like MobaXTerm or PuTTy
+
+### Result 
+
+#### Mummer
+
+ ![ref_qry](https://user-images.githubusercontent.com/370074/163407531-283b7eec-4d74-467f-884a-f4eeba89a62d.png)
+ 
+#### ACT
+
+![act](https://user-images.githubusercontent.com/370074/167854697-50ec159c-91fa-4611-9cc9-b9fd604b9423.png)
+
+#### Discussion
+
+The Mummer plot showed that the assembly and the reference are both similar. However the starting position is not chosen correctly in the file, thus it appears choppy in the image below. But if the starting position were to be corrected for, there would most probably be is a straight line going right through the plot. The same goes for ACT, is shows similaritiesbetween the files, but the staring position is off. 
+ 
+## Annotation
+The annotation was done with Prokka, this is an annotation tool for prokaryotic genomes.
+ 
+### Method
+
+The script below was used to run Prokka. The output included a gff file that was viewed in IGV (interactive genomics viewer). This is the more important output for our analysis. 
+ ```
+ #!/bin/bash
+#SBATCH -A uppmax2022-2-5
+#SBATCH -M snowy
+#SBATCH -p core -n 2
+#SBATCH -t 08:00:00
+#SBATCH -J Prokka-2
+#SBACTH --reservation=uppmax2022-2-5_8
+
+#load modules
+module load bioinfo-tools samtools/0.1.19 bwa prokka
+
+prokka \
+--outdir /home/samuel50/Genom_Analysis/Prokka/result \
+--addgenes --cpus 2 --kingdom Bacteria --species Enterococcus_faecium --strain E745 --prefix mygenome \
+/domus/h1/samuel50/Genom_Analysis/Genomic_Data/PACBIO/Complete_Assembly/Complete_Assembly_PACKBIO_30-03-16.38/Genome_assembly_Pacbio-30-03-16.38.contigs.fasta
+
+```
+ 
+### Results
+
+organism: Genus enterococcus_faecium E745
+contigs: 12
+bases: 3112718
+CDS: 3107
+gene: 3195
+rRNA: 18
+tRNA: 69
+tmRNA: 1
+
+
+
+
+ 
  
 ## BLAST
 
@@ -65,53 +144,6 @@ blastn -db nt -query Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -out out_B
 
 From the output we can see that "Enterococcus faecium strain E745, complete genome" has the best alignment to our sequence from the PAC-BIO output. Thus this is Enterococcus faecium strain E745, GenBank: CP014529.1 is your reference moving forward with analysis.
  
- 
- 
-## Mummer and Mummerplot
-Before running mummerplot the user needs to align a reference with the contigs from the Genome assembly (canu) with mummer.
-
-
-```
-module load bioinfo-tools samtools/0.1.19 bwa
-module load MUMmer
-mummer -mum -b -c /domus/h1/samuel50/Genom_Analysis/Genomic_Data/Reference/sequence.fasta /domus/h1/samuel50/Genom_Analysis/Genomic_Data/PACBIO/Complete_Assembly/Complete_Assembly_PACKBIO_30-03-16.38/Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -save mum.txt > ref_qry.mums
- 
- mummerplot --postscript --prefix=ref_qry ref_qry.mums
-
-gnuplot ref_qry.gp
-
-```
-Then view or print the postscript plot ref_qry.ps in whatever manner you wish.
-
- ![ref_qry](https://user-images.githubusercontent.com/370074/163407531-283b7eec-4d74-467f-884a-f4eeba89a62d.png)
-
- 
-## ACT
-
-![act](https://user-images.githubusercontent.com/370074/167854697-50ec159c-91fa-4611-9cc9-b9fd604b9423.png)
-
- 
- 
-## Prokka
- 
- ```
- #!/bin/bash
-#SBATCH -A uppmax2022-2-5
-#SBATCH -M snowy
-#SBATCH -p core -n 2
-#SBATCH -t 08:00:00
-#SBATCH -J Prokka-2
-#SBACTH --reservation=uppmax2022-2-5_8
-
-#load modules
-module load bioinfo-tools samtools/0.1.19 bwa prokka
-
-prokka \
---outdir /home/samuel50/Genom_Analysis/Prokka/result \
---addgenes --cpus 2 --kingdom Bacteria --species Enterococcus_faecium --strain E745 --prefix mygenome \
-/domus/h1/samuel50/Genom_Analysis/Genomic_Data/PACBIO/Complete_Assembly/Complete_Assembly_PACKBIO_30-03-16.38/Genome_assembly_Pacbio-30-03-16.38.contigs.fasta
-
-```
  
  
  
