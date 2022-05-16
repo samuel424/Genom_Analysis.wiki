@@ -33,8 +33,11 @@ fq.gz_s2 ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4
 The output was 4 different files per sample:
 
 1 trimmed paired forward read
+
 1 trimmed unpaired forward read
+
 1 trimmed paired reverse read
+
 1 trimmed unpaired reverse read
 
 The quality for the trimming was determined in the quality check - with FASTA QC
