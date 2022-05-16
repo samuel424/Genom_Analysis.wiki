@@ -174,7 +174,7 @@ The fil created for Bh and Serum needed to then be cut. Because HTseq provided u
  
 DEseq2 was then run via Uppmax using Rstudio with this R script below. The files to read were specified in a vector, and the conditions were stored in another vector. The conditions, in this case, were either BH or Serum cultures. The Deseq data was then generated using the command DESeqDataSetFromHTSeqCount. The data was then used to generate a MA-plot. The MA plot shows the mean of normalized counts on the x-axis and the logFC value on the y-axis. Each point is a gene that is color-coded to show the statistically significant values in blue, and the non-significant values in grey.
 
-A report was also generated which showed the specific genes and their logFC (log fold change) value. The positive logFC values are the genes that have a higher expression in the continuous cultures and the negative values are the genes that have a higher expression in the batch cultures.
+A report was also generated which showed the specific genes and their logFC (log fold change) value. The positive logFC values are the genes that have a higher expression in the BH cultures and the negative values are the genes that have a higher expression in the Serum cultures.
 
 With the help of Excel the genes with highest and lowest logFC were chosen
 
@@ -215,5 +215,12 @@ The resulting MA-plot, as well as the table of the genes and their logFC values,
 ![Untitled](https://user-images.githubusercontent.com/370074/167854184-90cb323f-bbe9-44b7-91e3-0f70a69a37af.png)
 
 ![image](https://user-images.githubusercontent.com/370074/168589127-cd3e5256-0b12-4ee1-9940-a63e82d0dae0.png)
+
 ## Discussion
+Phosphoribosylformylglycinamidine synthase subunit S,Q,CL,etc are complex involved in the purines biosynthetic pathway. they are important for ATP-dependent conversion of formylglycinamide ribonucleotide (FGAR) and glutamine to yield formylglycinamidine ribonucleotide (FGAM) and glutamate. These subunit appear for logFC 8.0 - 9.4. So I decided to look at logFC near 6. Most of these genes were hypothetical proteins, so I could not find that much info about them. But for those that I did found, I found gene correlated with general stress. I was also able to find genes for transport systems. These are the genes are more important for the bacteria living in BH condtion.
+
+For the genes in Serum I was also able to find genes that help with ATP. Genes involved with fatty acids,  transcriptional repression of the levanase operon by glucose but not by other sugars, and more interestingly Tagatose-6-phosphate kinase and ACP. So the genes in serum seem to work with a lot  more energy related genes. And show no signs of genes related to stress. 
+
+
+
 
