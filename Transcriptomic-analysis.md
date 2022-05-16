@@ -214,7 +214,6 @@ The resulting MA-plot, as well as the table of the genes and their logFC values,
 
 ![Untitled](https://user-images.githubusercontent.com/370074/167854184-90cb323f-bbe9-44b7-91e3-0f70a69a37af.png)
 
-![image](https://user-images.githubusercontent.com/370074/168583523-3a3e2785-3de9-4334-806b-0b9b0ccc936e.png)
-
+![image](https://user-images.githubusercontent.com/370074/168589127-cd3e5256-0b12-4ee1-9940-a63e82d0dae0.png)
 ## Discussion
 
