@@ -1,8 +1,10 @@
 All sbatch jobs can also be found in the map called Scripts
 
-## Canu to perform Genome assembly with Pac-BIO
+## Genome assembly & quality control
 
-According to the Canu documentation, Canu is a whole-genome shotgun de novo assembler that specializes in long-read technologies such as Pac-bio or Oxford Nanopore sequencing. Canu also includes pre-processing as it performs 3 different steps: correction, trimming, and assembly. The correction phase improves the accuracy of the bases in the reads, the trimming phase trims the reads and removes adapters, and then the assembly is made.
+Canu was used to perform Genome assembly with the Pac-BIO data. According to the documentation that is provided by Canu, Canu is a whole-genome shotgun de novo assembler that specializes in long-read technologies such as Pac-bio or Oxford Nanopore sequencing. Canu also includes pre-processing as it performs 3 different steps: correction, trimming, and assembly. The correction phase improves the accuracy of the bases in the reads, the trimming phase trims the reads and removes adapters, and then the assembly is made.
+
+### Method
 
 The analysis was started with performing a assembly on the DNA retrieved from project map: 
 ```
@@ -33,12 +35,12 @@ canu \
  -pacbio /home/samuel50/Genom_Analysis/Genomic_Data/PACBIO_data/data/*
 ```
 
-The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there.  
-
 ### Results
 ![Screenshot 2022-05-13 at 14 53 48](https://user-images.githubusercontent.com/370074/168287431-93621ec3-1df1-4fe0-97f8-12bd42f4cc31.png)
 
-The assembly has about the same length as the papers had, a length of 2,569,357 bp.
+### Discustion
+
+The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The assembly has about the same length as the papers had, a length of 2,569,357 bp.
 
  
 ## BLAST
