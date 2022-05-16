@@ -28,7 +28,7 @@ fq.gz_s2 ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4
 
 ```
 
-## Results and discussion
+## Results and Discussion
 
 The output was 4 different files per sample:
 
