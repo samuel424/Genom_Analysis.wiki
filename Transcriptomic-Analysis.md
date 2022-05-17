@@ -44,7 +44,7 @@ The quality for the trimming was determined in the quality check - with FASTA QC
 
 # Quality control
 
-The qualities of the RNA reads were assessed before and after trimming. This was done with FASTA Qc both of the times. 
+The qualities of the RNA reads were assessed before and after trimming. This was done with FASTA QC both of the times. 
 
 ## Method
 The script  below assets the quality before and after the trimming 
