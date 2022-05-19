@@ -1,6 +1,6 @@
 All sbatch jobs can also be found in the map called Scripts
 
-# Genome assembly & quality control
+# Genome assembly & Quality control
 
 Canu was used to perform Genome assembly with the Pac-BIO data. According to the documentation that is provided by Canu, Canu is a whole-genome shotgun de novo assembler that specializes in long-read technologies such as Pac-bio or Oxford Nanopore sequencing. Canu also includes pre-processing as it performs 3 different steps: correction, trimming, and assembly. The correction phase improves the accuracy of the bases in the reads, the trimming phase trims the reads and removes adapters, and then the assembly is made.
 
