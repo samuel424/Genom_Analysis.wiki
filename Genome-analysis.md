@@ -40,11 +40,11 @@ canu \
 
 ## Discustion
 
-The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The papers had a closed chromosomal sequence of 2,765,010 nt and 6 complete plasmids sequences. However I was not able to find anything in the paper regaring the number of pase-pairs (bp)in the paper. 
+The more important output from the assembly is .contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file .report is located in the GIT. More information regarding the assembly can be found there. The papers had a closed chromosomal sequence of 2,765,010 nt and 6 complete plasmids sequences. However I was not able to find anything in the paper regarding the number of base-pairs (bp)in the paper.  
 
 # Assembly evaluation
 
-Two different softwares were used for the assembly evaluation: Mummerplot and Artemis Comparison Tool (ACT). Mummerplot is a plotting tool for the MUMmer package. This is an aligner which, according to its manual, uses a suffix tree algorithm. For mummer a reference is needed. It identifies the Maximum Unique Matches between the two input sequences. ACT is a Java application, and is used for displaying pairwise comparisons between two or more DNA sequences. It is used to identify and analyse regions of similarity.
+Two different software's were used for the assembly evaluation: Mummerplot and Artemis Comparison Tool (ACT). Mummerplot is a plotting tool for the MUMmer package. This is an aligner which, according to its manual, uses a suffix tree algorithm. For mummer a reference is needed. It identifies the Maximum Unique Matches between the two input sequences. ACT is a Java application, and is used for displaying pairwise comparisons between two or more DNA sequences. It is used to identify and analyze regions of similarity. 
 
 ## Method
 
