@@ -80,6 +80,8 @@ Then view or print the postscript plot ref_qry.ps in whatever manner you wish.
 ### Discussion
 
 The Mummer plot showed that the assembly and the reference are both similar. However the starting position is not chosen correctly in the file, thus it appears choppy in the image below. But if the starting position were to be corrected for, there would most probably be is a straight line going right through the plot. The same goes for ACT, is shows similaritiesbetween the files, but the staring position is off. 
+
+To conclude the mummer shows that there are three lines where my assembly and reference match. It could be that both genomes do not start on the same base, and thus leas to a displacement. To better see the results, one can look at the results from BLASTn (further down on the page) 
  
 # Annotation
 The annotation was done with Prokka, this is an annotation tool for prokaryotic genomes.
