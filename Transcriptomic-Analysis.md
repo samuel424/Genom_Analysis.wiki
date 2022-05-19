@@ -136,7 +136,7 @@ The differential expression analysis was done with two softwares: Htseq and Dese
 
 # Method
 
-Htseq was run on the command line using this script. The input files were the sorted bam files obtained from the previous step (Mapping) as well as the gff file obtained from the annotation of the genomic analysis. Below , int e code, several options for the counting were used.
+Htseq was run on the command line using this script. The input files were the sorted bam files obtained from the previous step (Mapping) as well as the gff file obtained from the annotation of the genomic analysis. Below , in the code, several options for the counting were used.
 
 The options used specified:
 f - the format of the input data, in this case, bam.
@@ -168,7 +168,7 @@ htseq-count -f bam -r pos -i ID -s no -t CDS Serum-ERR1797969-file.bam Serum-ERR
  
  ```
  
-The fil created for Bh and Serum needed to then be cut. Because HTseq provided us with a file for each condition, with each file containing the gene and the count for all the three bam files (each in a separate field). The code below is a example of cutting filed 1 and 4 together into a separate file. This was done three times for each conditions, totalt of six files for DEeseq.  
+The fil created for Bh and Serum needed to then be cut. Because HTseq provided us with a file for each condition, with each file containing the gene and the count for all the three bam files (each in a separate field). The code below is a example of cutting filed 1 and 4 together into a separate file. This was done three times for each conditions, totalt of six files for the DEeseq analysis.  
 
  ``` 
  cut -d$'\t' -f 1,4 counts-Serum.txt >counts-Serum-3.txt 
@@ -219,9 +219,11 @@ The resulting MA-plot, as well as the table of the genes and their logFC values,
 ![image](https://user-images.githubusercontent.com/370074/168589127-cd3e5256-0b12-4ee1-9940-a63e82d0dae0.png)
 
 ## Discussion
-Phosphoribosylformylglycinamidine synthase subunit S,Q,CL,etc are complex involved in the purines biosynthetic pathway. they are important for ATP-dependent conversion of formylglycinamide ribonucleotide (FGAR) and glutamine to yield formylglycinamidine ribonucleotide (FGAM) and glutamate. These subunit appear for logFC 8.0 - 9.4 and relate to nucleotide biosynthesis systems.. Therfore I decided to look at logFC near 6. Most of these genes were hypothetical proteins, so I could not find that much info about them. But for those that I did found, I found genes correlated with general stress. I was also able to find genes for transport systems. These are the genes are more important for the bacteria living in BH condtion.
+Phosphoribosylformylglycinamidine synthase subunit S,Q,CL,etc are complex involved in the purines biosynthetic pathway. They are important for ATP-dependent conversion of formylglycinamide ribonucleotide (FGAR) and glutamine to yield formylglycinamidine ribonucleotide (FGAM) and glutamate. These subunit appear for logFC 8.0 - 9.4 and relate to nucleotide biosynthesis systems. Therfore I decided to look at logFC near 6. Most of these genes were hypothetical proteins, so I could not find that much info about them. But from those that I did found, I found genes correlated with general stress. I was also able to find genes for transport systems. These are the genes are more important for the bacteria living in BH condtion.
 
 For the genes in Serum I was also able to find genes that help with ATP. Genes involved with fatty acids,  transcriptional repression of the levanase operon by glucose but not by other sugars, and more interestingly Tagatose-6-phosphate kinase and ACP. So the genes in serum seem to work with a lot  more energy related genes. And show no signs of genes related to stress. 
+
+So from this we can conlcude that the nucleotide biosynthesis  are critical metabolic pathways for the proliferation and survival of E. faecium in the (human) bloodstream. 
 
 
 
