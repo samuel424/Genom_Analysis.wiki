@@ -40,7 +40,7 @@ canu \
 
 ## Discustion
 
-The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The papers had a closed chromosomal sequence of 2,765,010 nt and 6 complete plasmids sequences. From Canu we recive a lot more than that. 
+The more important output from the assembly is <prefix>.contigs.fasta. This is the entire genome in FASTA format. We do not need to check quality separately for this assembly, because this is done inside Canu. The file <output>.report is located in the GIT. More information regarding the assembly can be found there. The papers had a closed chromosomal sequence of 2,765,010 nt and 6 complete plasmids sequences. However I was not able to find anything in the paper regaring the number of pase-pairs (bp)in the paper. 
 
 # Assembly evaluation
 
