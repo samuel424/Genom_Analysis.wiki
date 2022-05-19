@@ -154,7 +154,7 @@ module load blast/2.9.0+
 blastn -db nt -query Genome_assembly_Pacbio-30-03-16.38.contigs.fasta -out out_BLAST.txt
  ```
 ## Result and Discussion
-From the output we can see that "Enterococcus faecium strain E745, complete genome" has the best alignment to our sequence from the PAC-BIO output. Thus this is Enterococcus faecium strain E745, GenBank: CP014529.1 is your reference moving forward with analysis.
+From the output we can see that "Enterococcus faecium strain E745, complete genome" has the best alignment to our sequence from the PAC-BIO output. Thus this is Enterococcus faecium strain E745, GenBank: CP014529.1 is the reference moving forward with the analysis.
  
  
  
