@@ -1,3 +1,5 @@
+All sbatch jobs can also be found in the map called Scripts
+
 # Pre-processing
 
 Because the raw RNA data was obtained from paired-end Illumina sequencing they have to be trimmed so the adapters that were used (that are not actually a part of the genome) can be removed. This was done with Trimmomatic. This is preformed mostlt inorder to gt a underastind o Trimmomatic, not to actyally use the files for the analysis. 
