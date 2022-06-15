@@ -225,6 +225,6 @@ For the genes in Serum I was also able to find genes that help with ATP. Genes i
 
 So from this we can conlcude that the nucleotide biosynthesis  are critical metabolic pathways for the proliferation and survival of E. faecium in the (human) bloodstream. 
 
-
+All the gene up- or downregulations is shown in the grah above. They all appear to be similar to the ones from the paper - most of the shown upregulated genes are involved in purine biosynthesis. PurS, PurL and PurQ are interacting with each other. The downregulated gene Tagatose-6-phosphate kinase is involved in carbohydrate metabolism. The Acyl carrier protein is for the fatty acid synthesis. The reason we look for this is that they are up regulate or downregulated, and we can thus differentiate the conditions (BH and SERUM)
 
 
